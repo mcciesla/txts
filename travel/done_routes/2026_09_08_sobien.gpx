@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="https://mapy.com/">
+	<wpt lat="49.528206" lon="22.330675">
+		<ele>329.465485</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.528008" lon="22.330578">
+		<ele>328.481354</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527940" lon="22.330503">
+		<ele>328.380310</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.528145" lon="22.330397">
+		<ele>329.566406</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527626" lon="22.330256">
+		<ele>334.490173</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527027" lon="22.328990">
+		<ele>360.155121</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527027" lon="22.329407">
+		<ele>366.068115</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.526768" lon="22.329650">
+		<ele>357.178040</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.526910" lon="22.329659">
+		<ele>360.344910</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527096" lon="22.329666">
+		<ele>360.505981</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527230" lon="22.329634">
+		<ele>359.400726</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527378" lon="22.329597">
+		<ele>353.915588</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527466" lon="22.329592">
+		<ele>345.484253</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527695" lon="22.330328">
+		<ele>332.459778</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.528140" lon="22.330385">
+		<ele>329.565277</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.527912" lon="22.330528">
+		<ele>328.305084</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.528070" lon="22.330624">
+		<ele>328.826660</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="49.528194" lon="22.330677">
+		<ele>329.401001</ele>
+		<name>New marker</name>
+	</wpt>
+</gpx>
+

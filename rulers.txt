@@ -1593,6 +1593,7 @@ Anglia ( England , Anglie , English State )
       William Pitt                                      ? ( William Pitt Młodszy wg W.P.P.K.O.S. )
                                                         przed 1805-? (?.7.-?) ( Pitt (William Pitt ml.) wg D.I. )
       William Wyndham Grenville                         1806-1807 ( wg D.I. )
+      Wellington                                        przed 1829-? ( wg P.P. )
       Robert Peel                                       1841-1846 ( sir Robert Peel wg D.I. )
       Derby                                             przed 1858-po 1859 (1.11.-?) ( wg D.I. )
       John Russell                                      ? ( wg U.E. )
@@ -1607,7 +1608,7 @@ Anglia ( England , Anglie , English State )
       Ramsay MacDonald                                  1924 i 1929-1935 ( MacDonald (James Ramsay MacDonald) wg D.I. )
       Chamberlain                                       przed 1939-? (?.4.-?) ( wg H.S.J.M. )
                                                         przed 1938-? (?.9.-?) ( wg D.I. )
-      Winston Churchill                                 ? ( wg V.K.T.H.O.H.E. i E.N.T.C.F.R.S.H.A.P. i C.A.R.T.G.O.S.K. i B.W.5.P.N.E. ) ( Churchill wg U.E. i H.O.W.P. i T.E.I.T.B.H.M.I.E.L. i L.A.T.T.G.I.O.E. ) ( Churchill (Winston) wg H.S.J.M. ) ( Churchill (sir Winston) wg S.S.M.C. )
+      Winston Churchill                                 ? ( wg V.K.T.H.O.H.E. i E.N.T.C.F.R.S.H.A.P. i C.A.R.T.G.O.S.K. i B.W.5.P.N.E. i P.P. ) ( Churchill wg U.E. i H.O.W.P. i T.E.I.T.B.H.M.I.E.L. i L.A.T.T.G.I.O.E. ) ( Churchill (Winston) wg H.S.J.M. ) ( Churchill (sir Winston) wg S.S.M.C. )
                                                         1940-1945 i 1951-1955 ( Churchill (Winston Leonard Spencer Churchill) wg D.I. )
                                                         przed 1954-? (9.11.-?) ( Winston S. Churchill (Churchill) wg A.T.L.B.T.C.S.O.H.D. )
                                                         przed 1940-? (19.6.-?) ( wg P.W.B.O.N. )
@@ -1728,6 +1729,7 @@ Anglia ( England , Anglie , English State )
       Life Ascending - The Ten Great Inventions of Evolution
       The Genetic Book of the Dead: A Darwinian Reverie
       Prusy - Powstanie i upadek 1600-1947
+      Principy počítačů
 
 Anglowie ( Angles )
   Bibliografia :
@@ -39474,6 +39476,7 @@ Stany Zjednoczone Ameryki Północnej ( Spojené státy americké , USA , United
                                                         przed 1957-? ( Eisenhower wg D.A.T.M.T.E.O.G.I. )
                                                         przed 1955-? ( Eisenhower wg P.W.A.D. )  
                                                         przed 1956-? ( Eisenhower (Eisenwhower) wg T.D.O.T.T. )
+                                                        1953-? ( Eisenhower wg P.P. )
   John Fitzgerald Kennedy		                            1961-1963 ( wg V.N.M.S.D. )
                                                         1961-1963 ( 20.1.-22.11. ) ( wg F.C.A.R.F. )
       				         	                                ? ( wg O.L. i M.Ś. ) ( John F. Kennedy wg E.N.T.C.F.R.S.H.A.P. i T.T.D.C.O.L.A.D. ) ( John F. Kennedy (Kennedy) wg T.R.L.Z.S.L.R.S.B. ) ( John F. Kennedy (JFK, John Kennedy, Kennedy) wg T.D.W.S.A.A.C.I.T.D. ) ( JFK wg N.B.Y.T.S.O.W.W.T.A.W.W.B. )
@@ -39579,6 +39582,7 @@ Stany Zjednoczone Ameryki Północnej ( Spojené státy americké , USA , United
       Masada 66-73 n.e.
       The Enigma of Reason - A New Theory of Human Understanding
       Prusy - Powstanie i upadek 1600-1947
+      Principy počítačů
 
 Księstwo Starodubskie
   Bibliografia :
@@ -40610,7 +40614,7 @@ Szwabia ( Swabia , Švábsko , Schwaben )
       Lechowe Pole 955
       Chojnice 1454, Świecino 1462
 
-Szwajcaria ( Switzerland , Die Schweiz )
+Szwajcaria ( Switzerland , Die Schweiz , Švýcarsko )
   Swiss Confederation ( Confederation , Konfederacja Szwajcarska , Schweizerische Eidgenossenschaft , Związek Szwajcarski )
   Helvetian Republic ( Helvetic republic , Helvetic Republic )
   Confederatio Helvetica
@@ -40625,6 +40629,7 @@ Szwajcaria ( Switzerland , Die Schweiz )
       Bibracte-Wogezy 58 p.n.e.
       Burgundczycy - Książęta równi królom
       The Enigma of Reason - A New Theory of Human Understanding
+      Principy počítačů
 
 Szwecja ( Sweden , Švédsko , Schweden )
   Królestwo Szwecji ( The Kingdom of Sweden )
@@ -46799,5 +46804,6 @@ Bibliografia :
     [227] The Genetic Book of the Dead: A Darwinian Reverie ; Richard Dawkins ; 2025
     [228] The Enigma of Reason - A New Theory of Human Understanding ; Hugo Mercier , Dan Sperber ; 2018
     [229] Prusy - Powstanie i upadek 1600-1947 ; Christopher Clark ; 2024
+    [230] Principy počítačů ; Václav Jirovský ; 1998
   Źródła internetowe :
     [1] Encyklopedie panovníků , http://www.panovnici.kvalitne.cz/

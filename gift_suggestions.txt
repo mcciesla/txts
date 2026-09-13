@@ -15,6 +15,7 @@ books - Monarchs, Rulers, Dynasties and Kingdoms of the World - R. F. Tapsell
       - Genesis - Bernard Beckett
       - Category Theory for Programmers - Bartosz Milewski
       - Causality: Models, Reasoning, and Inference - Judea Pearl
+      - Ordinary Men: Reserve Police Battalion 101 and the Final Solution in Poland - Christopher R. Browning
       - The Power of Babel: A Natural History of Language - John McWhorter
       - Assembling Life: How Can Life Begin on Earth and Other Habitable Planets? - David W. Deamer
       - The Plague Cycle: The Unending War Between Humanity and Infectious Disease - Charles Kenny

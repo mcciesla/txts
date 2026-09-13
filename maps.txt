@@ -216,6 +216,7 @@
     - České Středohoří - západ ; VKÚ Harmanec ; Edice KČT ; 10 ; 1:50000
     - Český ráj ; Eurokart ; Kartografie HP ; 1:25000
     - Český ráj ; VKÚ Harmanec ; Edice KČT ; 19 ; 1:50000
+    - Český ráj - Hruboskalsko, Trosky a Podtrosecká údolí ; Eurokart ; Kartografie HP ; 1:17500
     - Dolní Pojizeří - Mladoboleslavsko a Nymbursko ; KČT ; Edice KČT ; 17 ; 1:50000
     - Góry Stołowe ; Galileos ; 1:30000
     - Góry Złote - Rychlebské hory ; Compass ; 1:35000
@@ -725,6 +726,7 @@
     - Bieszczady ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:75000
     - Bieszczady - Bukovské vrchy ; VKÚ Harmanec ; 163 ; 1:50000
     - Bieszczady - Pogórze Przemyskie ; Demart ; 1:75000
+    - Bieszczadzkie pogranicze - Wyhorlat, Góry Bukowskie ; Compass ; 1:50000
     - Čergov ; VKÚ Harmanec ; 104 ; 1:50000
     - Gorce ; Agencja Wydawnicza WIT ; 1:35000
     - Gorce ; Compass ; 1:40000
@@ -883,6 +885,7 @@
     - Bieszczady ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:75000
     - Bieszczady - Bukovské vrchy ; VKÚ Harmanec ; 163 ; 1:50000
     - Bieszczady - Pogórze Przemyskie ; Demart ; 1:75000
+    - Bieszczadzkie pogranicze - Wyhorlat, Góry Bukowskie ; Compass ; 1:50000
     - Burda - Ipeľská pahorkatina ; VKÚ Harmanec ; 142 ; 1:50000
     - Cerová vrchovina - Lučenec ; VKÚ Harmanec ; 141 ; 1:50000
     - Chočské vrchy - Vodná nádrž Liptovská Mara ; VKÚ Harmanec ; 111 ; 1:50000
@@ -924,6 +927,7 @@
     - Podunajská rovina - Diakovce ; VKÚ Harmanec ; 153 ; 1:50000
     - Podunajská rovina - Veľký Meder ; VKÚ Harmanec ; 154 ; 1:50000
     - Poľana ; VKÚ Harmanec ; 133 ; 1:50000
+    - Povstalecké mesto Martin - orientačný plán ; Odbor obchodu a cestovného ruchu ONV v Matine a Okresná správa cestovného ruchu v Martine ; Tlačiarne SNP, Závod Neografia Martin
     - Slanské vrchy - Dargov ; 117 ; 1:50000
     - Slezské Beskydy a Jablunkovsko ; VKÚ Harmanec ; Edice KČT ; 97 ; 1:50000
     - Slovenský kras ; TatraPlan ; 5037 ; 1:50000
@@ -1056,6 +1060,7 @@
     - Bieszczady ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:75000
     - Bieszczady - Bukovské vrchy ; VKÚ Harmanec ; 163 ; 1:50000
     - Bieszczady - Pogórze Przemyskie ; Demart ; 1:75000
+    - Bieszczadzkie pogranicze - Wyhorlat, Góry Bukowskie ; Compass ; 1:50000
     - Vihorlatské vrchy - Zemplínská Šírava ; VKÚ Harmanec ; 126 ; 1:50000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000

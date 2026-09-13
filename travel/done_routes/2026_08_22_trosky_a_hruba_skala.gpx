@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="https://mapy.com/">
+	<wpt lat="50.527910" lon="15.247631">
+		<ele>293.629761</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.527740" lon="15.247072">
+		<ele>293.527924</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.527610" lon="15.246420">
+		<ele>293.398499</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.525920" lon="15.245208">
+		<ele>289.836731</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.525677" lon="15.244857">
+		<ele>289.148834</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.525513" lon="15.244530">
+		<ele>288.600037</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.525307" lon="15.244403">
+		<ele>288.306213</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.523643" lon="15.245390">
+		<ele>280.839386</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.523310" lon="15.245600">
+		<ele>278.788147</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.523643" lon="15.245388">
+		<ele>280.839386</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.523590" lon="15.245224">
+		<ele>281.290588</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.522984" lon="15.243894">
+		<ele>278.726257</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.522087" lon="15.243856">
+		<ele>275.193542</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.521065" lon="15.242366">
+		<ele>274.400024</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.521150" lon="15.241850">
+		<ele>275.186157</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.521683" lon="15.240978">
+		<ele>278.010406</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.519848" lon="15.238575">
+		<ele>321.498688</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.518845" lon="15.234723">
+		<ele>360.778595</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.518402" lon="15.233444">
+		<ele>400.771088</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517044" lon="15.230498">
+		<ele>450.903198</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516838" lon="15.231105">
+		<ele>457.442505</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516770" lon="15.231174">
+		<ele>459.418304</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516700" lon="15.231292">
+		<ele>461.333801</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516644" lon="15.231068">
+		<ele>466.317749</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516605" lon="15.230756">
+		<ele>467.894318</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516540" lon="15.230510">
+		<ele>468.730286</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516495" lon="15.230544">
+		<ele>469.319946</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516518" lon="15.230772">
+		<ele>468.877258</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516495" lon="15.231108">
+		<ele>467.736542</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516438" lon="15.231405">
+		<ele>463.654785</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516490" lon="15.231094">
+		<ele>467.642456</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516514" lon="15.230767">
+		<ele>468.818329</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516490" lon="15.230531">
+		<ele>469.337463</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516420" lon="15.230198">
+		<ele>462.829773</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516304" lon="15.230002">
+		<ele>455.595825</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516260" lon="15.230140">
+		<ele>456.458435</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516304" lon="15.229998">
+		<ele>455.515167</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516420" lon="15.230209">
+		<ele>462.829773</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516490" lon="15.230536">
+		<ele>469.337494</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516580" lon="15.230553">
+		<ele>467.492371</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516624" lon="15.230847">
+		<ele>467.539825</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516660" lon="15.231121">
+		<ele>464.880188</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516700" lon="15.231292">
+		<ele>461.333801</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516770" lon="15.231174">
+		<ele>459.418304</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516830" lon="15.231086">
+		<ele>458.248749</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517044" lon="15.230494">
+		<ele>450.903137</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517120" lon="15.230361">
+		<ele>448.677246</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517190" lon="15.230461">
+		<ele>448.581757</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517147" lon="15.230300">
+		<ele>447.460419</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517277" lon="15.230104">
+		<ele>444.608765</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516605" lon="15.229024">
+		<ele>430.798920</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.515236" lon="15.230483">
+		<ele>414.717102</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.514965" lon="15.231062">
+		<ele>412.664368</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.514870" lon="15.230661">
+		<ele>410.837067</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.514828" lon="15.229745">
+		<ele>408.216522</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.514774" lon="15.229477">
+		<ele>406.429230</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.514885" lon="15.228394">
+		<ele>403.439301</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.515915" lon="15.224298">
+		<ele>380.098785</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.515990" lon="15.224027">
+		<ele>377.985016</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516064" lon="15.223904">
+		<ele>376.883301</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.516937" lon="15.222356">
+		<ele>358.770813</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.517345" lon="15.221814">
+		<ele>359.582581</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.519016" lon="15.219491">
+		<ele>365.953125</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.521180" lon="15.212485">
+		<ele>300.818146</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.521576" lon="15.211080">
+		<ele>270.785431</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.521637" lon="15.210554">
+		<ele>269.434204</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.522490" lon="15.209974">
+		<ele>270.846222</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.522705" lon="15.210064">
+		<ele>271.455811</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.523090" lon="15.209846">
+		<ele>272.098389</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.526350" lon="15.209969">
+		<ele>294.666931</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.528700" lon="15.209369">
+		<ele>288.119019</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.532887" lon="15.210001">
+		<ele>295.600037</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.535065" lon="15.213041">
+		<ele>300.506470</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.536120" lon="15.209572">
+		<ele>312.591309</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.536350" lon="15.208864">
+		<ele>312.175964</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.539810" lon="15.203918">
+		<ele>335.044983</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.540440" lon="15.202189">
+		<ele>341.031708</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.540980" lon="15.200724">
+		<ele>344.200012</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.540394" lon="15.197311">
+		<ele>348.629089</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.540947" lon="15.196363">
+		<ele>354.576385</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.542076" lon="15.194350">
+		<ele>358.451660</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.542030" lon="15.194115">
+		<ele>358.777740</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.541935" lon="15.194056">
+		<ele>361.915405</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.541890" lon="15.193804">
+		<ele>367.136047</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.542255" lon="15.192528">
+		<ele>384.228760</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.542675" lon="15.191666">
+		<ele>389.595337</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.543450" lon="15.189702">
+		<ele>387.752472</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545372" lon="15.188584">
+		<ele>380.546204</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544727" lon="15.191368">
+		<ele>367.201965</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544685" lon="15.191607">
+		<ele>366.600006</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544483" lon="15.192465">
+		<ele>366.351135</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544613" lon="15.192760">
+		<ele>364.855927</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544740" lon="15.193332">
+		<ele>365.400024</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544876" lon="15.193752">
+		<ele>359.504639</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544907" lon="15.193881">
+		<ele>364.303284</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545000" lon="15.194203">
+		<ele>359.636536</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545086" lon="15.194409">
+		<ele>358.427826</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545193" lon="15.194603">
+		<ele>363.083405</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545025" lon="15.194863">
+		<ele>362.724762</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544940" lon="15.195000">
+		<ele>362.539124</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545044" lon="15.195109">
+		<ele>360.283478</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544980" lon="15.194951">
+		<ele>362.431152</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545025" lon="15.194865">
+		<ele>362.719421</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545162" lon="15.194694">
+		<ele>363.146149</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545204" lon="15.194769">
+		<ele>362.638702</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545376" lon="15.194710">
+		<ele>359.558838</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545200" lon="15.194758">
+		<ele>362.714111</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545160" lon="15.194683">
+		<ele>363.156891</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545190" lon="15.194597">
+		<ele>363.092621</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545080" lon="15.194399">
+		<ele>358.191345</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545000" lon="15.194190">
+		<ele>360.229858</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544920" lon="15.194098">
+		<ele>364.923462</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544850" lon="15.194125">
+		<ele>365.433716</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544746" lon="15.194149">
+		<ele>365.235992</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544632" lon="15.194254">
+		<ele>364.719940</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544563" lon="15.194332">
+		<ele>363.469543</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544617" lon="15.194264">
+		<ele>364.763855</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544716" lon="15.194171">
+		<ele>365.193848</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544830" lon="15.194118">
+		<ele>365.480469</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544914" lon="15.194035">
+		<ele>365.799988</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544890" lon="15.193868">
+		<ele>363.496185</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544860" lon="15.193734">
+		<ele>358.738525</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544730" lon="15.193339">
+		<ele>365.400024</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544605" lon="15.192771">
+		<ele>364.864014</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544556" lon="15.192570">
+		<ele>364.651733</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544605" lon="15.192747">
+		<ele>364.796814</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545258" lon="15.192457">
+		<ele>342.799774</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545920" lon="15.194683">
+		<ele>323.357361</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545440" lon="15.195901">
+		<ele>310.700439</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545654" lon="15.197325">
+		<ele>304.323761</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544620" lon="15.199326">
+		<ele>291.348663</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544650" lon="15.200565">
+		<ele>292.334229</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544630" lon="15.202988">
+		<ele>285.585876</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.544790" lon="15.204138">
+		<ele>284.002441</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545223" lon="15.206841">
+		<ele>278.000000</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.545246" lon="15.207013">
+		<ele>277.689758</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.546116" lon="15.209186">
+		<ele>264.600006</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.546425" lon="15.209690">
+		<ele>263.143646</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.547020" lon="15.211318">
+		<ele>258.822449</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.547703" lon="15.211697">
+		<ele>257.301300</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.548096" lon="15.212030">
+		<ele>256.769958</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.549710" lon="15.213773">
+		<ele>258.780823</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.549740" lon="15.213816">
+		<ele>259.108673</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.549820" lon="15.213730">
+		<ele>259.207092</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.549896" lon="15.213594">
+		<ele>258.986359</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.550076" lon="15.213408">
+		<ele>258.754333</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.550190" lon="15.213255">
+		<ele>258.820831</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.550300" lon="15.213177">
+		<ele>258.958771</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.550354" lon="15.213129">
+		<ele>258.910156</ele>
+		<name>New marker</name>
+	</wpt>
+	<wpt lat="50.550323" lon="15.213017">
+		<ele>258.246552</ele>
+		<name>New marker</name>
+	</wpt>
+</gpx>
+
