@@ -300,6 +300,7 @@ POP.SCIENCE :
         Początek Wszechświata ; John D. Barrow
         Struktura Vesmíru - čas, prostor a povaha reality ; Brian Greene
         Sztuczne Słońce ; Gleb Anfiłow
+        The Random Universe - How Models and Probability Help Us Make Sense of the Cosmos ; Andrew H. Jaffe
         To Explain The World - The Discovery of Modern Science ; Steven Weinberg
         Tváří v tvář ; Steven Weinberg
         W Poszukiwaniu Kota Schrödingera ; John Gribbin
@@ -311,6 +312,7 @@ POP.SCIENCE :
         100 Najwybitniejszych Uczonych Wszech Czasów ; John Simmons
         A short account of the Destruction of the Indies ; Bartolome de las Casas
         Agresja Amerykańska w Wietnamie ; Marian Wolin
+        Anglosasi - Historia początków Anglii ; Marc Morris
         Antické Černomoří ; Radislav Hošek , Jan Bouzek
         Arabowie ; Janusz Danecki
         Arménie – tři tisíce let dějin a kultůry ; Burchard Brentjes

@@ -63,6 +63,7 @@ books - Monarchs, Rulers, Dynasties and Kingdoms of the World - R. F. Tapsell
       - Artificial Intelligence for Humans, Volume 3: Deep Learning and Neural Networks - Jeff Heaton
       - Proof and the Art of Mathematics - Joel David Hamkins
       - Felony and the Guilty Mind in Medieval England - Elizabeth Papp Kamali
+      - Kapetyngowie - Dynastia, która stworzyła średniowieczną Francję ; Justine Firnhaber-Baker
       - Dynastie Świata - Przewodnik chronologiczny i genealogiczny - John E.Morby
       - Burza nad Pacyfikiem. Tom 1 - Zbigniew Flisowski
       - Askulum 90–89 p.n.e - Małgorzata Członkowska-Naumiuk
@@ -88,6 +89,7 @@ books - Monarchs, Rulers, Dynasties and Kingdoms of the World - R. F. Tapsell
       - The Origins of Knowledge and Imagination - Jacob Bronowski
       - On Liberty - John Stuart Mill
       - Take Pride - Jessica Tracy
+      - Justynian - Cesarz, żołnierz, święty ; Peter Sarris
       - Niemcza 1017 - Paweł Rochala
       - Połock 1579 - Dariusz Kupisz
       - Grenada 1492 - Roman Warszewski
@@ -170,7 +172,6 @@ books - Monarchs, Rulers, Dynasties and Kingdoms of the World - R. F. Tapsell
       - Transactional Information Systems: Theory, Algorithms, and the Practice of Concurrency Control and Recovery - Gottfried Vossen, Gerhard Weikum
       - The Art of SQL - Stephane Faroult, Peter Robson
       - The Huns - Edward Arthur Thompson
-      - Siedem Kleopatr - Anna Świderkówna
       - Hellenika. Wizerunek epoki od Aleksandra do Augusta - Anna Świderkówna
       - A History of Rome Down to the Reign of Constantine - Max Cary, Howard Hayes Scullard
       - A History of Greece to 322 B.C. - Nicholas Geoffrey Lemprière Hammond

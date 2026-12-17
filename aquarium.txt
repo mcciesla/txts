@@ -9,10 +9,11 @@ Fish
 2 (00) Ancistrus (Zbrojnik) (Ancistrus dolichopterus (Zbrojnik niebieski) (?)) [algae tablety, gotowane warzywa (na dlugosc rozciety groszek, cukinie, ogorek), catfish chips, gelowe jedzenie specyficznie dla zbrojnikow, mrozone max raz na tydzien (bloodworm (larwy ochotki, patentka), artemia (brine shrimp, žábronožka), mysis shrimp (lasonóg))]
 2 (03) Gastrodermus nanus (+4) (Kirysek mały) [platki dla ryb tropikalnych (rozdrobnione), nano-peletki szybko opadajace, micro-granule, mrozone (niedorosla artemia (baby brine shrimp, žábronožka), daphnia, cyclops (oczlik, buchanka)), zywe (niedorosla artemia (baby brine shrimp, žábronožka), daphnia, cyclops (oczlik, buchanka)), rozdrobione algae tablety rzadko]
 6 (00) Gastrodermus pygmaeus (+2) (Kirysek karłowaty) [platki dla ryb tropikalnych (rozdrobnione), nano-peletki szybko opadajace, gelowe jedzenie na dno, gotowane warzywa male kawaleczki nie kazdy dzien (cukinie, ogorki), mrozone (daphnia, cyclops (oczlik, buchanka)), zywe (niedorosla artemia (baby brine shrimp, žábronožka))]
-5 (03) Hoplisoma trilineatum (+1) (Kirysek trójpręgi) [tablety dla ryb jedzacych z dna, catfish peletki, mikro-peletki, mrozone (bloodworm (larwy ochotki, patentka), daphnia, artemia (brine shrimp, žábronožka), tubifex (rurecznik, nitentky)), zywe (bloodworm (larwy ochotki, patentka), daphnia, artemia (brine shrimp, žábronožka), tubifex (rurecznik, nitentky))]
-6 (02) Paracheirodon innesi (Neon Innesa) [platki dla ryb tropikalnych (rozdrobnione), micro-granule, mrozone (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka)), zywe (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka)), gotowane warzywa rzadko (szpinak, cukinie, salatka), mrozone max raz na tydzien (Bloodworm (larwy ochotki, patentka))]
-3 (00) Poecilia wingei (Gupik Endlera) [platki dla ryb tropikalnych (rozdrobnione), nano-peletki, algae/spirulina-based flakes, mrozone (daphnia, niedorosla artemia (baby brine shrimp, žábronožka), cyclops (oczlik, buchanka)), zywe (daphnia, niedorosla artemia (baby brine shrimp, žábronožka), cyclops (oczlik, buchanka), grindal worm (roupice bílá, doniczkowiec mniejszy))]
-3 (1?) (06) Pseudomugil paskai (+5) (Modrook Paskai) [platki dla ryb tropikalnych (rozdrobnione), nano-peletki, mrozone (daphnia, cyclops (oczlik, buchanka), niedorosla artemia (baby brine shrimp, žábronožka)), zywe (daphnia, niedorosla artemia (baby brine shrimp, žábronožka))]
+2 (06) Hoplisoma trilineatum (+4) (Kirysek trójpręgi) [tablety dla ryb jedzacych z dna, catfish peletki, mikro-peletki, mrozone (bloodworm (larwy ochotki, patentka), daphnia, artemia (brine shrimp, žábronožka), tubifex (rurecznik, nitentky)), zywe (bloodworm (larwy ochotki, patentka), daphnia, artemia (brine shrimp, žábronožka), tubifex (rurecznik, nitentky))]
+5 (03) Paracheirodon innesi (+1) (Neon Innesa) [platki dla ryb tropikalnych (rozdrobnione), micro-granule, mrozone (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka)), zywe (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka)), gotowane warzywa rzadko (szpinak, cukinie, salatka), mrozone max raz na tydzien (Bloodworm (larwy ochotki, patentka))]
+6+(10+?) (01) Poecilia wingei (Gupik Endlera) [platki dla ryb tropikalnych (rozdrobnione), nano-peletki, algae/spirulina-based flakes, mrozone (daphnia, niedorosla artemia (baby brine shrimp, žábronožka), cyclops (oczlik, buchanka)), zywe (daphnia, niedorosla artemia (baby brine shrimp, žábronožka), cyclops (oczlik, buchanka), grindal worm (roupice bílá, doniczkowiec mniejszy))]
+3 (06) Pseudomugil paskai (+5) (Modrook Paskai) [platki dla ryb tropikalnych (rozdrobnione), nano-peletki, mrozone (daphnia, cyclops (oczlik, buchanka), niedorosla artemia (baby brine shrimp, žábronožka)), zywe (daphnia, niedorosla artemia (baby brine shrimp, žábronožka))]
+6 (00) Microdevario kubotai (+4) (Kubotai rasbora) [platki dla ryb tropikalnych (rozdrobnione), mikro-peletki, mrozone (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka), pociete albo male bloodworm (larwy ochotki, patentka), microworms (Panagrellus redivivus, nicienie mikro, háďátko živorodé), vinegar eels (Turbatrix aceti, węgorek octowy, háďátko octové)), zywe (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka), pociete albo male bloodworm (larwy ochotki, patentka), microworms (Panagrellus redivivus, nicienie mikro, háďátko živorodé), vinegar eels (Turbatrix aceti, węgorek octowy, háďátko octové))]
 --------------
 0 (03) Aphyosemion australe (Proporczykowiec z Kap Lopez) [platki dla ryb tropikalnych, nano-peletki, mrozone (daphnia, artemia (brine shrimp, žábronožka), bloodworm (larwy ochotki, patentka)), zywe (niedorosla artemia (baby brine shrimp, žábronožka), white worm (doniczkowiec biały, roupice bělavá), grindal worm (roupice bílá, doniczkowiec mniejszy))]
 0 (02) Paracheirodon axelrodi (Neon czerwony) [platki dla ryb tropikalnych (rozdrobnione), micro-granule, mrozone (daphnia, artemia (brine shrimp, žábronožka), glass worm (wodzienie, szklarki, koretra)), mrozone max raz na tydzien (bloodworm (larwy ochotki, patentka)), gotowane warzywa rzadko (szpinak, cukinie, salatka)]
@@ -20,33 +21,34 @@ Fish
 -----------------------------------------------------
 Shrimp
 --------------
-6 (00) Caridina multidentata (Krewetka Amano) (+2) [rozdrobione algae tablety, gotowane warzywa (salatka, szpinak, cukinie, ogorek), peletki dla krewetek]
+8 (00) Caridina multidentata (Krewetka Amano) [rozdrobione algae tablety, gotowane warzywa (salatka, szpinak, cukinie, ogorek), peletki dla krewetek , mrozone (bloodworm (larwy ochotki, patentka), artemia (brine shrimp, žábronožka)), shrimp lollies (lizaki dla krewetek)]
+11 (00) Neocaridina davidi "Blue Diamond?" [rozdrobione algae tablety, gotowane warzywa (salatka, szpinak, cukinie, ogorek, marchewka), peletki dla krewetek, mrozone (bloodworm (larwy ochotki, patentka), artemia (brine shrimp, žábronožka)), shrimp lollies (lizaki dla krewetek), spirulina-rich algae wafers , snowflake food (soybean hulls)]
 -----------------------------------------------------
 Snails
 --------------
 1 (?)
 10+ Anentome helena
-4 Clithon corona (?)
+4(?) Clithon corona (?)
 10+ Physella acuta (?)
 2 Vitta zebra (Nerite snail)
 -----------------------------------------------------
 Plants
 --------------
 Aegagropila brownii (Marimo, Marimo moss ball)
-Anacharis (Elodea) (?)
+Anacharis (Elodea)
 Anubias barteri
 Cabomba caroliniana
+Ceratopteris pteroides
 Cryptocoryne (Cryptocoryne becketii (?))
 Echinodorus bleheri (Echinodorus grisebachii)
 Lemna minor (?)
 Limnophila heterophylla (?)
-Limnobium laevigatum (?) (Amazon Frogbit)
+Limnobium laevigatum (Amazon Frogbit)
 Ludwigia repens (narrow)
 Sagittaria subulata
 Taxiphyllum barbieri
 Vallisneria tortifolia
-(?)
-(?) - powierzchnia
+Ceratophyllum demersum (Hornwort) (?)
 (?)
 -----------------------------------------------------
 Food
@@ -72,6 +74,7 @@ Tablets :
     - Dajana Tablets Bottom - slimaki ++, Corydoras ++
 -----------------------------------------------------
 Algae/spirulina-based flakes : 
+spirulina-rich algae wafers :
 Bottom feeder tablets : Tropical Supervit Tablet B
 Catfish chips :
 Catfish pellets :
@@ -105,6 +108,8 @@ Zywe :
     - niedorosla artemia (baby brine shrimp, žábronožka)
     - tubifex (rurecznik, nitentky)
     - white worm (doniczkowiec biały, roupice bělavá)
+Shrimp lollies (lizaki dla krewetek) :
+Snowflake food (soybean hulls) :
 -----------------------------------------------------
 Ambastaia sidthimunki (Bocja karłowata, Dwarf loach) [6-8+ (10+)][24-28 C (24-30)][8-12 Y (8-20)][5-6 cm][6-7.5 pH (5.5-8)][3-12 dGH (3-20)][2-8 dKH] (?? - lepiej nie zwir, zabijaja slimaki, stresuje i moze zranic Amano shrimp, zabije mniejsze krewetki (Neocaridina davidi), stresuje spokojne ryby (Fundulopanchax amieti, Pangio kuhlii, Corydoras pygmaeus, Pseudomugil paskai), konflikty z terytorialnymi rybami zyjacymi na dnie (Apistogramma macmasteri, Apistogramma cacatuoides, Pelvicachromis taeniatus), konflikty z innymi rybami zyjacymi na dnie (Corydoras schultzei)) 29 PLN x
 Ancistrus dolichopterus [1-4][22-27 C][10-15 Y][10-15 cm][6-7.5 pH (6-8)][5-15 dGH][2-10 dKH]
@@ -180,6 +185,7 @@ Microdevario kubotai (Kubotai rasbora) [10-12+ (8-10+)][22-26 C (20-28)][3-5 Y][
     - male: slimmer and sleeker profile, more striking and brilliant metallic lime-green or yellow-green sheen
     - female: noticeably rounder and deeper abdomen, slightly more muted color
     - stresuja je aktywne rybki (Poecilia wingei, Corydoras paleatus)
+    - platki dla ryb tropikalnych (rozdrobnione), mikro-peletki, mrozone (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka), pociete albo male bloodworm (larwy ochotki, patentka), microworms (Panagrellus redivivus, nicienie mikro, háďátko živorodé), vinegar eels (Turbatrix aceti, węgorek octowy, háďátko octové)), zywe (daphnia, artemia (brine shrimp, žábronožka), cyclops (oczlik, buchanka), pociete albo male bloodworm (larwy ochotki, patentka), microworms (Panagrellus redivivus, nicienie mikro, háďátko živorodé), vinegar eels (Turbatrix aceti, węgorek octowy, háďátko octové))
 Mikrogeophagus altispinosus (Bolivian ram) [2 (para)][22-28 C (24-26)][4-6 Y][7.5-10 cm][6-7.5 pH (6.5-7.5)][3-15 dGH (9-12)][0-10 dKH (1-5)]
 Nannostomus beckfordi (Drobnoustek Beckforda, Golden pencilfish) [6-8+ (10+)(2-3 females for 1 male)][22-28 C (24-26)][3-5 Y (2-3)][3.5-5 cm][6-7.5 pH (5-7.5)(6-7)][2-12 dGH (1-15)(1-8)][0-6 dKH]
 Otocinclus vittatus (Otosek szerokopasy) [6+ (10+)][21-26 C (22-24)][3-5 Y][3.5-5 cm][6.5-7.5 pH][4-15 dGH (2-8)][1-4 dKH (1-8)]
@@ -221,6 +227,7 @@ Trichogaster chuna (Honey gourami, Prętnik trójbarwny) [2 (para) (3-4 (1 male 
     - male : longer and pointed dorsal fin, bright lemon-yellow outer rim on dorsal fin, slender and torpedo-shaped body
     - female : orangish or reddish rim on dorsal fin, continuous and solid and broad stripe from eye to tail, rounder belly
     - moga je stresowac inne gurami (Trichogaster leeri), moga sie wzajemnie stresowac z innymi rybkami zyjacymi przy powierzchni i czesciowo terytorialnymi (Aphyosemion australe), moga je stresowac bardzo aktywne ryby (Trichogaster chuna)
+Trichogaster labiosa [2 (para) (3 (1 male 2 female))][22-28 C][4 Y][7-9 cm (8-10)][6-7.5 pH (6-6.5)][4-15 dGH (5-15)(4-10)(4-12)][3-8 dKH (3-20)]
 Trichogaster leeri (Pearl gourami, Gurami mozaikowy) [1-3 (1 male 2 females)][25-28 C][4-6 Y (4-10)][10-12.5 cm][6-7.5 pH (5.5-8)(6.5-7)][2-18 dGH (4-18)][4-15 dKH (4-20)]
     - male : throat and chest is vibrant orange-red, slimmer and V-shaped body, longer and pointed dorsal fin, longer and (ragged or fringed) anal fin
     - female : rounder belly
@@ -231,16 +238,20 @@ Xiphophorus hellerii (Mieczyk) [1 male + 2-3 females][22-28 C][3-5 Y][14-16 cm][
 Yasuhikotakia morleti (Skunk loach, Bocja mysia) [6-8+][24-30 C][5-10 Y (8-10)][10 cm][6-7.5 pH (6.5-7)][5-12 dGH (2-12)][2-8 dKH] (?? - lepiej nie zwir, wymagaja raczej wieksze akwarium, fin-nipping, stresuje spokojne ryby, moze atakowac mniejsze rybki) 15 PLN x
 ---
 Cambarellus (rak) [1-2(para)][18-26 C(depends on species)][1.5-2 Y][2.5-5 cm][6.5-7.8 pH][5-20 dGH][3-15 dKH] (?? - problem z malymi rybkami i krewetkami)
-Caridina cantonensis [6-10+][20-23 C][1.5-2 Y (1.5-3)][2.5-4 cm][5.5-6.5 pH][4-6 dGH][0-1 dKH] (?? - zla temperatura, uczulone, de facto musza byc same) x
+Caridina cantonensis [6-10+][20-23 C][1.5-2 Y (1.5-3)][2.5-4 cm][5.5-6.5 pH][4-6 dGH][0-1 dKH] (?? - zla temperatura, uczulone, de facto musza byc same)
+Caridina gracilirostris (Pinokio shrimp) [5-10+][22-28 C (24-26)(20-28)][1-3 Y][3-4 cm (3-4.5)][6.5-7.5 pH (6-8)(6.5-7.8)][4-12 dGH (4-15)][2-8 dKH (1-8)]
 Caridina multidentata (Amano shrimp) [3-5+ (6+)][20-22 C (20-25.5)(18-27)][2-3 Y (5-7)][4-6.5 cm][6.5-7.5 pH (6-8)][4-14 dGH (6-10)][2-8 dKH]
-    - rozdrobione algae tablety, gotowane warzywa (salatka, szpinak, cukinie, ogorek), peletki dla krewetek
-Neocaridina davidi (Cherry shrimp) [10+][21-26 C (16-27)][1-2 C (1-5)][2.5-4 cm][7-7.5 pH (6.5-8)][6-8 dGH][2-4 dKH]
+    - rozdrobione algae tablety, gotowane warzywa (salatka, szpinak, cukinie, ogorek), peletki dla krewetek , mrozone (bloodworm (larwy ochotki, patentka), artemia (brine shrimp, žábronožka)), shrimp lollies (lizaki dla krewetek)
+Mekhongthelphusa (Siamthelphusa, Mekong crab) [1-10 (5-10)][22-27 C (23-26)][2+ Y][3-6 cm (5-6)][6-8 pH (6.5-7.5)][5-20 dGH (8-15)][4-10 dKH]
+Neocaridina davidi (Cherry shrimp) [10+][21-26 C (16-27)][1-2 Y (1-5)][2.5-4 cm][7-7.5 pH (6.5-8)][6-8 dGH][2-4 dKH]
+    - rozdrobione algae tablety, gotowane warzywa (salatka, szpinak, cukinie, ogorek, marchewka), peletki dla krewetek, mrozone (bloodworm (larwy ochotki, patentka), artemia (brine shrimp, žábronožka)), shrimp lollies (lizaki dla krewetek), spirulina-rich algae wafers , snowflake food (soybean hulls)
 ---
 Anentome helena [22-28 C][7.8-8 pH][8-15 dGH (6-25)][4-15 dKH]
 Clithon corona [22-28 C][7-8.5 pH (7-8)(6.5-8.5)][6-20 dGH (8-15)][5-12 dKH (5-10)]
 Filopaludina martensi (White Wizard Snail) [20-28 C (22-26)][7-8.5 pH (6.5-8.5)(7-9)][5-20 dGH][4-12 dKH] (?? - need sand or small round gravel)
 Physella acuta [18-28 C][7-8 pH (7.2-8.5)][4-15 dGH][3-15 dKH]
 Vitta zebra (Nerite snail) [22-26 C (18-29)][6.5-8.5 pH (6.5-8)(7-8.5)][6-18 dGH][3-18 dKH]
+Vittina semiconica (Vittina natalensis, Onion snail) [22-26 C (20-28)][7.2-8.4 pH (6.5-8.5)(7-8.2)][7-25 dGH (6-15)][4-10 dKH]
 ----------------------------
 
 

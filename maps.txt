@@ -82,6 +82,7 @@
     - Malé Karpaty - Bratislava ; VKÚ Harmanec ; 127 ; 1:50000
     - Malé Karpaty - Juh ; VKÚ Harmanec ; 9 ; 1:25000
   - Česká republika - Praha ; Kartografie Praha ; 1:500000/1:11000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Deutschland - Alemania - Allemagne - Duitsland - Germania - Germany - Německo - Německo - Niemcy - Tyskland ; Marco Polo ; Euro ; 1:750000
@@ -100,6 +101,7 @@
   - Schweiz - Suisse - Svizzera - Switzerland ; Marco Polo ; 1:303000
   - Slovenská republika - Slowakische Republik - Slovak Republic - République Slovaquie : Automapa - Autokarte ; Marco Polo ; 1:300000
   - Štajerska : Slovenske Gorice - Haloze - Boč ; Kartografija ; 1:50000
+  - Wien - Viedeň - orientačná mapa ; Slovenská kartografia ; 1:20000/1:12500
 - Azerbaijan
   - Gruzja 3w1 ; ExpressMap ; Comfort! map ; 1:450000
 - Belarus
@@ -107,6 +109,7 @@
   - Europa ; Demart ; moto ; 1:3400000
   - Europa - mapa samochodowa krajów Unii Europejskiej ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:5000000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Suwalszczyzna ; ExpressMap ; 1:85000
 - Belgium
@@ -255,7 +258,10 @@
     - Podřipsko ; KČT ; Edice KČT ; 9 ; 1:50000
     - Pošumaví - Vimpersko ; KČT ; Edice KČT ; 69 ; 1:50000
     - Prachovské skály ; Kartografie HP ; 1:7000
+    - Praha ; Kartografie Praha
     - Praha a okolí ; Kartografie Praha ; 100 ; 1:70000
+    - Praha do kapsy - Plán města ; Kartografie Praha ; 1:20000
+    - Praha - plán města - Stadtplan - city map ; GeoClub ; Shocart 1:16000/1:10000
     - Praha-Prčice - mapa pochodu ; Kartografie Praha ; 1:150000
     - Rychlebské hory a Lázně Jeseník ; KČT ; Edice KČT ; 54 ; 1:50000
     - Rychlebské hory - Góry Złote ; Galileos ; 1:40000
@@ -274,7 +280,9 @@
     - Ziemia Kłodzka ; ExpressMap ; Comfort! map ; 1:60000
     - Zlatohorská vrchovina - Góry Opawskie ; JENA ; 1:50000
     - Železné hory ; VKÚ Harmanec ; Edice KČT ; 45 ; 1:50000
+  - Brno ; Euro City ; GeoCenter International Praha ; 1:15000
   - Česká republika - Praha ; Kartografie Praha ; 1:500000/1:11000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Deutschland - Alemania - Allemagne - Duitsland - Germania - Germany - Německo - Německo - Niemcy - Tyskland ; Marco Polo ; Euro ; 1:750000
@@ -294,8 +302,7 @@
   - Pavlovské vrchy a Dolní Podyjí ; KČT ; Edice KČT ; 88 ; 1:50000
   - Podyjí a Vranovská přehrada ; KČT ; Edice KČT ; 81 ; 1:50000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
-  - Praha ; Kartografie Praha
-  - Praha do kapsy - Plán města ; Kartografie Praha ; 1:20000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Rozhledny Česka ; Kartografie Praha ; 1:500000
   - Rybnik, Żory, Jastrzębie-Zdrój, Wodzisław Śląski i okolice ; Galileos ; 1:50000
@@ -393,6 +400,7 @@
   - Belgien - Luxembourg ; RV Verlag ; Euro Cart ; 1:300000
   - Clervaux - Huldange : Édition touristique ; Administration du Cadastre et de la Topographie, Division de la Topographie ; Luxembourg: Grand-Duché Carte Régionale - Grossherzogtum Regionale Karte ; R1 ; 1:20000
   - Česká republika - Praha ; Kartografie Praha ; 1:500000/1:11000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Dänemark - Luxembourg ; RV Verlag ; Euro Cart ; Euro-Regionalkarte ; 1:300000
@@ -410,6 +418,7 @@
   - Nördlicher Steigerwald - Bamberg 4in1 ; Kompass ; 167 ; 1:50000
   - Österreich - Austria - Rakousko ; Marco Polo ; 1:300000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Rozhledny Česka ; Kartografie Praha ; 1:500000
   - Schweiz - Suisse - Svizzera - Switzerland ; Marco Polo ; 1:303000
@@ -461,6 +470,7 @@
     - Podunajská rovina - Veľký Meder ; VKÚ Harmanec ; 154 ; 1:50000
     - Slanské vrchy - Dargov ; VKÚ Harmanec ; 117 ; 1:50000
     - Slovenský kras ; TatraPlan ; 5037 ; 1:50000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Europa ; Demart ; moto ; 1:3400000
@@ -588,6 +598,7 @@
   - Europa ; Demart ; moto ; 1:3400000
   - Europa - mapa samochodowa krajów Unii Europejskiej ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:5000000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Suwalszczyzna ; ExpressMap ; 1:85000
 - Luxembourg
@@ -753,6 +764,7 @@
     - Západné Tatry - Roháče ; VKÚ Harmanec ; 112 ; 1:50000
   - Biebrzański Park Narodowy ; ExpressMap ; Comfort! map ; 1:85000
   - Česká republika - Praha ; Kartografie Praha ; 1:500000/1:11000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Deutschland - Alemania - Allemagne - Duitsland - Germania - Germany - Německo - Německo - Niemcy - Tyskland ; Marco Polo ; Euro ; 1:750000
@@ -783,6 +795,7 @@
   - Pobrzeże Bałtyku - Die Ostseeküste Länderkarte - Od Dziwnowa do Kołobrzegu ; Galileos ; Wydawnictwo turystyczne Plan ; Wybrzeże Bałtyku z mapami Plan ; B ; 1:45000
   - Pojezierze Drawskie - część wschodnia ; Galileos ; Plan ; 1:50000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Pomorze ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:400000
   - Powiat Bocheński i okolice ; Regis ; 1:45000
   - Powiat Krapkowicki i okolice ; Galileos ; 1:40000
@@ -839,6 +852,7 @@
   - Gruzja 3w1 ; ExpressMap ; Comfort! map ; 1:450000
   - Norway ; ExpressMap ; Comfort! map ; 1:1000000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Suomi - Finland ; Marco Polo ; 1:850000
   - Suwalszczyzna ; ExpressMap ; 1:85000
@@ -870,6 +884,7 @@
   - Suva planina - Svrljiške planine ; Geokarta ; 1:55000
 - Slovakia
   - Karpaty
+    - Bánovce nad Bebravou - orientačný plán mesta so zameraním na podchytenie podnikateľských aktivít ; RIS - reklama, informácie, služby
     - Beskid Niski ; Compass ; 1:50000
     - Beskid Niski ; ExpressMap ; Comfort! map ; 1:70000
     - Beskid Sądecki - Pieniny ; VKÚ Harmanec ; 159 ; 1:50000
@@ -886,6 +901,7 @@
     - Bieszczady - Bukovské vrchy ; VKÚ Harmanec ; 163 ; 1:50000
     - Bieszczady - Pogórze Przemyskie ; Demart ; 1:75000
     - Bieszczadzkie pogranicze - Wyhorlat, Góry Bukowskie ; Compass ; 1:50000
+    - Bratislava - mapa mesta - town plan - stadtplan - várostérkép ; VKÚ Harmanec ; 1:20000/1:5000
     - Burda - Ipeľská pahorkatina ; VKÚ Harmanec ; 142 ; 1:50000
     - Cerová vrchovina - Lučenec ; VKÚ Harmanec ; 141 ; 1:50000
     - Chočské vrchy - Vodná nádrž Liptovská Mara ; VKÚ Harmanec ; 111 ; 1:50000
@@ -928,6 +944,8 @@
     - Podunajská rovina - Veľký Meder ; VKÚ Harmanec ; 154 ; 1:50000
     - Poľana ; VKÚ Harmanec ; 133 ; 1:50000
     - Povstalecké mesto Martin - orientačný plán ; Odbor obchodu a cestovného ruchu ONV v Matine a Okresná správa cestovného ruchu v Martine ; Tlačiarne SNP, Závod Neografia Martin
+    - Púchov - mapa mesta - mapa okresu ; Reklamná agentúra Oscar Ing. Jan Maxa
+    - Púchov - plán mesta - Stadtplan - Town plan ; Mestský úrad Púchov ; P. F. Slovakia ; 1:10000
     - Slanské vrchy - Dargov ; 117 ; 1:50000
     - Slezské Beskydy a Jablunkovsko ; VKÚ Harmanec ; Edice KČT ; 97 ; 1:50000
     - Slovenský kras ; TatraPlan ; 5037 ; 1:50000
@@ -937,6 +955,7 @@
     - Stolické vrchy - Revúca ; VKÚ Harmanec ; 135 ; 1:50000
     - Stražovské vrchy - Trenčianske Teplice ; VKÚ Harmanec ; 119 ; 1:50000
     - Súľovské vrchy ; VKÚ Harmanec ; 157 ; 1:50000
+    - Šaľa - plán mesta - térkép - stadtplan ; NJ INTERMEDIA
     - Štiavnické vrchy ; VKÚ Harmanec ; 138 ; 1:50000
     - Tatry ; Demart ; 1:20000
     - Tatry ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:40000
@@ -952,6 +971,7 @@
     - Západné Tatry - Podbanské + Zverovka ; VKÚ Harmanec ; 3 ; 1:25000
     - Západné Tatry - Roháče ; VKÚ Harmanec ; 112 ; 1:50000
   - Česká republika - Praha ; Kartografie Praha ; 1:500000/1:11000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Europa ; Demart ; moto ; 1:3400000
@@ -960,6 +980,7 @@
   - Maďarsko - Ungarn - Hungaria ; Marco Polo ; Euro-Mapa Země ; 1:300000
   - Österreich - Austria - Rakousko ; Marco Polo ; 1:300000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Rozhledny Česka ; Kartografie Praha ; 1:500000
   - Slovenská republika - Slowakische Republik - Slovak Republic - République Slovaquie : Automapa - Autokarte ; Marco Polo ; 1:300000
@@ -1062,6 +1083,7 @@
     - Bieszczady - Pogórze Przemyskie ; Demart ; 1:75000
     - Bieszczadzkie pogranicze - Wyhorlat, Góry Bukowskie ; Compass ; 1:50000
     - Vihorlatské vrchy - Zemplínská Šírava ; VKÚ Harmanec ; 126 ; 1:50000
+  - Česko a Slovensko - Tschechien und Slowakei - Czechia and Slovakia ; EuroClub ; GeoClub ; Shocart ; 1:500000
   - Československá socialistická republika ; Kartografické nakladatelství ; Kartografie, n.p. Praha
   - Československá socialistická republika ; Slovenská kartografia ; 1:1500000
   - Europa ; Demart ; moto ; 1:3400000
@@ -1069,6 +1091,7 @@
   - Europa - mapa samochodowa krajów Unii Europejskiej ; Gazeta Wyborcza ; Mapa Gazety Wyborczej ; 1:5000000
   - Maďarsko - Ungarn - Hungaria ; Marco Polo ; Euro-Mapa Země ; 1:300000
   - Polska - mapa przeglądowa Europy ; Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych Warszawa-Wrocław ; 1:1000000
+  - Polska - mapa samochodowa ; Polskie Przedsiębiorstwo Wydawnictw Kartograficznych im. Eugeniusza Romera S.A. Warszawa-Wrocław ; 31-031 ; 1:750000
   - Prehľadná mapa pre medzinárodné diaľkové spoje - Mapa k cestovnému poriadku ČSD ; Nakladateľstvo dopravy a spojov ; Kartografický a reprodukčný ústav v Prahe ; Ústřední správa geodézie a kartografie ; 1:7200000/?
   - Rumunsko - Romania - Rumänien ; GeoClub ; EuroClub ; 1:800000
   - Slovenská republika - Slowakische Republik - Slovak Republic - République Slovaquie : Automapa - Autokarte ; Marco Polo ; 1:300000
